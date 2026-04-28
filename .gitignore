@@ -1,3 +1,4 @@
 node_modules/
 wa_session/
 *.log
+.DS_Store
