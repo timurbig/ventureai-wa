@@ -1,0 +1,15 @@
+{
+  "name": "ventureai-whatsapp",
+  "version": "1.0.0",
+  "description": "VentureAI WhatsApp personal account service",
+  "main": "wa-service.js",
+  "scripts": {
+    "start": "node wa-service.js",
+    "dev": "nodemon wa-service.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "qrcode-terminal": "^0.12.0",
+    "express": "^4.18.2"
+  }
+}
